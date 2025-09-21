@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Thực hành với Javascript</title>
+</head>
+<body>
+	<p>JS làm thay đổi thuộc tính src (source) của hình ảnh (img)</p>
+	<div>
+		<img id="hinhanh" src="https://www.w3schools.com/js/pic_bulboff.gif"/>
+	</div>
+	<input type="button" id="NutBat" value="Bật đèn"/>
+	<input type="button" id="NutTat" value="Tắt đèn"/>
+</body>
+</html>
+<script language="javascript">
+	var hinhdenTat="https://www.w3schools.com/js/pic_bulboff.gif";
+	var hinhdenBat="https://www.w3schools.com/js/pic_bulbon.gif";
+	document.getElementById("NutTat").onclick=function(){
+		document.getElementById("hinhanh").src = hinhdenTat;
+	}
+	document.getElementById("NutBat").onclick=function(){
+		document.getElementById("hinhanh").src = hinhdenBat;
+	}
+</script>

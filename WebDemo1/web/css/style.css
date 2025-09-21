@@ -1,0 +1,30 @@
+@charset "utf-8";
+body{
+	background-color:cornsilk;/*Thiết lập mầu nền*/
+	font-size: 14px;/*Thiết lập kích thước chữ*/
+	font-family: Tahoma;/*Kiểu chữ*/
+	color:black;/*Mầu chữ*/
+	text-align: left; /*Chữ căn lề trái*/
+}
+p {
+	color: green; 
+	font-family:'Times New Roman'; 
+	font-size: 20px 
+}
+.tieudemonhoc{
+	color: blueviolet; 
+	font-family:'Times New Roman'; 
+	font-size: 30px
+}
+.tieudechuong{
+	color: darkmagenta; 
+	font-family:'Tahoma'; 
+	font-size: 25px 
+}
+.tieudebai{
+	color: blue; 
+	font-family:'Tahoma'; 
+	font-size: 20px 
+}
+/* CSS Document */
+
